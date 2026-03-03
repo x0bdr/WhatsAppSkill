@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw WhatsApp Linking"
+  short_description: "Onboard business numbers to OpenClaw via Meta Tech Provider."
+  default_prompt: "Help me connect my business WhatsApp number to OpenClaw using Meta Embedded Signup, then verify webhook delivery."
